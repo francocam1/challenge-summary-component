@@ -27,7 +27,7 @@ body{
     flex-direction: column;
     height: 100vh;
     padding: 25px;
-    background-image: url(/images/pattern-background-mobile.svg);
+    background-image: url("../images/pattern-background-mobile.svg");
     
     background-repeat: no-repeat;
     background-position: top;
@@ -152,7 +152,7 @@ body{
 
 @media (min-width: 800px) {
     body{
-        background-image: url(/images/pattern-background-desktop.svg);
+        background-image: url(../images/pattern-background-desktop.svg);
         background-position: top;
         background-repeat: no-repeat;
         background-size: contain;
